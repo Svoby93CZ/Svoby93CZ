@@ -1,16 +1,33 @@
-## Hi there 👋
+# Svoby — weby na míru a Android aplikace
 
-<!--
-**Svoby93CZ/Svoby93CZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ahoj, jsem Michal „Svoby“ Svoboda z Bruntálu. Stavím weby pro malé firmy
+a živnostníky a Android aplikace v Kotlinu — od návrhu přes kód až po nasazení.
 
-Here are some ideas to get you started:
+🌐 Portfolio a služby: [www.svoby.dev](https://www.svoby.dev)
+✉️ ms.svoboda93@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Co dělám
+
+- **Weby na míru** — rychlé, přehledné stránky, které zákazník najde
+  (menu, otevírací doba, kontakt, navigace)
+- **Redesign a údržba** — úklid a modernizace stávajících webů
+- **Android aplikace** — Kotlin, offline-first, soukromí uživatele na prvním místě
+- **Tiskové materiály** — letáky a plakáty až po přípravu pro tisk
+
+## Vybrané projekty
+
+- **[ASCII Studio](https://github.com/Svoby93CZ/ASCII-convert)** — Android
+  aplikace převádějící fotky na ASCII art, kompletně offline
+- **[Guild Master](https://github.com/Svoby93CZ/Guild_Master)** — idle hra
+  v TypeScriptu, hratelná v prohlížeči
+- **[drive_hud_radary](https://github.com/Svoby93CZ/drive_hud_radary)** —
+  týdenní automatická aktualizace dat z OpenStreetMap přes GitHub Actions
+- **[auramichaell.cz](https://auramichaell.cz)** — web masážního studia
+  (repozitář privátní)
+
+## Stack
+
+HTML · CSS · JavaScript · TypeScript · Kotlin · Python · GitHub Actions ·
+Cloudflare Workers
+
+> Potřebuješ web, který tě zákazníci najdou? Napiš mi.
